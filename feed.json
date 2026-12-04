@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T10:38:31+00:00",
+ "generatedAt": "2026-12-03T08:56:42+00:00",
  "ageBands": [
   {
    "id": "2-4",
@@ -5338,6 +5338,582 @@
    "durationSec": 180,
    "stream": "https://escuelita-tv.github.io/media-018/oO1mhG50Oho/master.m3u8",
    "thumbnail": "https://escuelita-tv.github.io/feed/img/oO1mhG50Oho.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "iaz34v12Pdc",
+   "title": "8 Manualidades de Halloween para decorar - DIY Halloween decoración",
+   "description": "Recopilatorio de manualidades de Halloween para decorar, para que puedas hacer la decoración de tu casa o fiesta con divertidos diys de Halloween hechos por ti mismo. Son muy sencillos y están todos explicados paso a paso, así que anímate a hacerlos. Para hacer estas ideas de decoración necesitarás diferentes materiales, pero todos ellos son muy económicos y fáciles de conseguir. Los materiales a utilizar son papel, vasos de cartón, lana, palitos de madera, gasas, etc. Puedes realizar estas manualidades para decorar tu fiesta de Halloween, tu centro de ocio, tu lugar de trabajo o tu lugar de",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 488,
+   "stream": "https://escuelita-tv.github.io/media-018/iaz34v12Pdc/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/iaz34v12Pdc.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "cRqlPngu5SQ",
+   "title": "7 Calabazas de Halloween con manualidades fáciles",
+   "description": "Aprende cómo hacer calabazas de Halloween con manualidades, te enseñamos 7 ideas fáciles de hacer para que puedas realizar tu propia calabaza de halloween DIY (con todo tipo de materiales, incluso con material reciclado). En este vídeo te mostramos paso a paso como puedes hacer diferentes tipos de calabazas. Son todas muy fáciles de realizar, tan solo tienes que seguir las instrucciones que se muestran en cada tutorial. Elige la que más te guste y créala con tus propias manos. Encontrarás calabazas con manualidades de diferentes tipos, aquí el listado completo: 00:14 Calabaza con tiras d",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 424,
+   "stream": "https://escuelita-tv.github.io/media-018/cRqlPngu5SQ/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/cRqlPngu5SQ.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "r1tIcX-fmSk",
+   "title": "7 Manualidades para HALLOWEEN fáciles con material reciclado",
+   "description": "Tutorial de manualidades para Halloween con reciclaje, con las que podrás dar una segunda vida útil reciclando materiales como latas, botellas, envases o tubos de cartón. Todas estas ideas para Halloween son muy fáciles de hacer y rápidas, así que podrás hacerlas tu mismo. En este vídeo te enseñamos a reciclar latas, bombillas, envases, tubos de cartón, cajas de huevos, alambre y muchos otros materiales, que se convertirán en adornos monstruosos ideales para utilizarlos como decoración para tu hogar durante la fiesta de Halloween. Todas estas manualidades son muy útiles para utilizar como de",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 349,
+   "stream": "https://escuelita-tv.github.io/media-018/r1tIcX-fmSk/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/r1tIcX-fmSk.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "DXoKSBFSVh8",
+   "title": "Origami de Halloween - Fantasma saliendo de calabaza con 1 hoja de papel",
+   "description": "Te enseño paso a paso como hacer un origami para Halloween con el que podrás decorar tu propia fiesta de Halloween con un toque creativo y original, tan solo utilizando 1 hoja de papel y tus propias manos. El único material que vamos a necesitas es una hoja de papel. Como verás, el fantasma es de color blanco y la calabaza de color naranja, esto es posible ya que hemos utilizado un papel que tiene un color distinto por cada lado (naranja por uno y blanco por otro). Si no tienes este tipo de papel en casa, siempre puedes coger un folio blanco y pintarlo del color que más te guste. Al tratarse",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 266,
+   "stream": "https://escuelita-tv.github.io/media-018/DXoKSBFSVh8/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/DXoKSBFSVh8.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "BpA_rOurLac",
+   "title": "Cómo hacer fantasmas para Halloween con manualidades (incluye moldes)",
+   "description": "Aprende como hacer fantasmas para Halloween fáciles con manualidades, un total de 9 ideas para decorar tu casa con fantasmas de todo tipo la noche de Halloween. Es muy divertido y no da miedo. Para hacer estas manualidades de fantasmas vamos a utilizar todo tipo de materiales, todos ellos muy económicos y fáciles de conseguir, tales como papel, algodón, velas, etc. Para poder hacerlo solo tienes que seguir paso a paso las instrucciones de cada uno de los vídeos, como verás algunos son tal fáciles de hacer que te hemos dejado la idea de forma resumida. Para que puedas replicar cada una de est",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 343,
+   "stream": "https://escuelita-tv.github.io/media-018/BpA_rOurLac/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/BpA_rOurLac.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "alzaDIW9Io0",
+   "title": "3 Barcos de papel fáciles de hacer con papiroflexia",
+   "description": "Te enseñamos como hacer barcos de papel fáciles utilizando una hoja de papel, un sencillo tutorial de papiroflexia dónde conseguirás hacer un barco de papel paso a paso utilizando tus propias manos. En el vídeo puedes aprender a hacer varias embarcaciones diferentes, todas ellas muy fáciles de realizar. Aquí tienes el listado completo: 00:07 Velero de papel 01:32 Barco de papel 03:02 Yate de papel Estas manualidades son estupendas, para hacerlas solamente necesitas una única hoja de papel. Debes tener en cuenta que cuanto más gruesa sea más robusto y resistente será tu barco y que cuanto má",
+   "topic": "manualidades",
+   "collection": "papel",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 254,
+   "stream": "https://escuelita-tv.github.io/media-019/alzaDIW9Io0/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/alzaDIW9Io0.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "BXod1BSDwFg",
+   "title": "Fantasma de Halloween con rollo de papel fácil paso a paso. ¡Moldes!",
+   "description": "Sencilla idea para hacer un fantasma de Halloween fácil con un rollo de papel higiénico. Es una manualidad que quedará estupenda junto al resto de monstruos de Halloween con rollos de papel que ya hemos hecho en nuestro canal. Este fantasma es la manualidad con rollo de papel más fácil que vamos a realizar, básicamente consiste en pintar o decorar el tubo de cartón para que parezca un terrorífico fantasma. Aun así, para que sea todavía más sencillo, al final de esta descripción te dejamos un enlace los moldes o plantilla para que puedas descargarlo. Solamente tienes que copiarla en tu rulo d",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 91,
+   "stream": "https://escuelita-tv.github.io/media-019/BXod1BSDwFg/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/BXod1BSDwFg.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "MPg4ASQoYeU",
+   "title": "Frankestein: Manualidad para Halloween con rollo de papel ¡Moldes!",
+   "description": "Tutorial para aprender a hacer un Frankestein para Halloween con un rollo de papel higiénico, una manualidad muy sencilla de realizar que podrás utilizar para decorar tu fiesta de Halloween con figuras de material reciclado como esta. Dada su simplicidad y facilidad de hacer, esta manualidad es utilizada por el grupo docente de los colegios para enseñar manualidades de Halloween fáciles con rollos de papel higiénico. Además, este recurso cumple una doble función, por una parte crearás un estupendo monstruo de Frankestein para Halloween con lo que los peques se divertirán, y por otra parte es",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 119,
+   "stream": "https://escuelita-tv.github.io/media-019/MPg4ASQoYeU/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/MPg4ASQoYeU.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "9AuL6ZBz-i8",
+   "title": "Gato negro con rollo de papel para decorar en Halloween",
+   "description": "Te enseñamos como hacer un gato con un rollo de papel higiénico paso a paso, una manualidad para Halloween muy sencilla. Ya verás como te diviertes creando tu propio gato negro para decorar en Halloween. Esta manualidad es muy sencilla de hacer, por lo que es una de las preferidas por padres y maestros para hacer con pequeños. Además, como vamos a hacer este gatito reciclando el tubo de cartón que encontraremos dentro del rollo de papel higiénico, estamos haciendo a su vez una manualidad de Halloween con reciclaje. Aprovecha esta oportunidad para concienciar sobre la importancia que tiene",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 128,
+   "stream": "https://escuelita-tv.github.io/media-019/9AuL6ZBz-i8/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/9AuL6ZBz-i8.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "yTnrMAyNnoU",
+   "title": "5 dinosaurios con rollos de papel fáciles (incluye moldes)",
+   "description": "Sencillo tutorial donde te mostramos como hacer dinosaurios con rollos de papel higiénico, una manualidad de reciclaje creativo muy fácil y divertida. Para hacer estos dinosaurios vamos a reciclar los tubos de cartón que se encuentran en el interior de los rollos de papel de WC, así conociéremos sobre la importancia del reciclaje haciendo una manualidad de dinosaurios, algo muy llamativo. Los materiales son muy sencillos, solamente nos harán falta los propios rollos de papel, pintura de colores, un rotulador negro, tijeras y pegamento. Es una idea estupenda para hacer tanto en la casa como e",
+   "topic": "manualidades",
+   "collection": "animales",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 361,
+   "stream": "https://escuelita-tv.github.io/media-019/yTnrMAyNnoU/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/yTnrMAyNnoU.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "tTJqt2iSIKQ",
+   "title": "Cómo hacer telarañas para Halloween fáciles (3 Ideas)",
+   "description": "En este vídeo te enseñamos tres telarañas para Halloween fáciles de hacer, un recopilatorio de ideas que te mostrarán como hacer una telaraña de forma sencilla que podrás utilizar para decorar tu casa el día de muertos. Todas estas ideas son facilísimas, en muy pocos minutos puedes hacer muchas telarañas que te servirán para decorar tu hogar. Puedes colgarlas del techo, ponerlas encima de un mueble, en la mesa, en la ventana o dónde tú quieras. En el vídeo se muestran varias formas de hacer telas de araña con diferentes materiales. Hemos utilizado papel, silicona caliente e incluso una bolsa",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 242,
+   "stream": "https://escuelita-tv.github.io/media-019/tTJqt2iSIKQ/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/tTJqt2iSIKQ.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "F1BfKvu0ZAw",
+   "title": "4 Manualidades para HALLOWEEN con papel muy fáciles",
+   "description": "Te enseñamos como hacer manualidades para Halloween con papel fáciles, se trata de ideas muy sencillas que podrás utilizar para decorar tu fiesta de Halloween de una forma divertida y original. Estas figuras de papel son muy fáciles de hacer, tan solo necesitarás una hoja de papel y plegarla sobre si misma según las instrucciones del vídeo. Así conseguirás realizar una estupenda calabaza de papel, un fantasma muy amigable, una terrorífica calavera y un murciélago súper chulo. Todas las figuras se han realizado con técnicas de origami o papiroflexia, que consisten en doblar el papel hasta re",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 287,
+   "stream": "https://escuelita-tv.github.io/media-019/F1BfKvu0ZAw/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/F1BfKvu0ZAw.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "aCfJGKNclv4",
+   "title": "Cómo hacer una telaraña de papel fácil para Halloween",
+   "description": "Sencillo tutorial para aprender cómo hacer una telaraña de papel para Halloween, una manualidad muy fácil y rápida que servirá como adorno para decorar tu casa el día de muertos. Hacer esta telaraña de papel es facilísimo, para ello solo vamos a necesitar papel del color que más te guste y unas tijeras. Si sigues este tutorial paso a paso y recortas el papel según se indica en las instrucciones del vídeo, verás que no tiene perdida . El papel que nosotros hemos utilizado es de 80mg y 100mg, aunque puedes hacerlo con otro más grueso, incluso con cartulina, la técnica para recatarlo es exactam",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 187,
+   "stream": "https://escuelita-tv.github.io/media-017/aCfJGKNclv4/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/aCfJGKNclv4.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "7JBVCDm7_Vc",
+   "title": "7 Manualidades de Halloween con rollos de papel muy fáciles",
+   "description": "Ideas sencillas de manualidades de Halloween reciclando los tubos de cartón que encontrarás en el interior de los rollos de papel higiénico. Estas manualidades para Halloween son muy fáciles de hacer y rápidas, las tendrás hechas en pocos minutos. Te enseñamos como puedes reciclar los rollos de papel higiénico o cocina para convertirlos en unas monstruosas y divertidas figuras fáciles para hacer. Son tan fáciles que todo el mundo puede utilizarlas para decorar su habitación o fiesta de Halloween. Estas manualidades son muy utilizadas por maestros y personal docente para decorar los colegios",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 392,
+   "stream": "https://escuelita-tv.github.io/media-019/7JBVCDm7_Vc/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/7JBVCDm7_Vc.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "qDDymkhL6ik",
+   "title": "Calabaza de origami 3D para Halloween. ¡Fácil y Original!",
+   "description": "Tutorial para aprender a hacer una calabaza de origami 3d para Halloween, una de las manualidades para Halloween más bonitas que puedes realizar, ya que al ser en tres dimensiones puedes colocarlas dónde desees, porque parecerán casi calabazas de verdad. Para hacer esta calabaza hemos empleado técnicas de origami, que consiste en doblar el papel hasta conseguir la figura deseada. El único material que vas a necesitar será una hoja de papel naranja para hacer el cuerpo de la calabaza y un poquito de papel crepe verde para hacer su tallo. Cuando hacemos esta manualidad podemos decir que estamo",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 477,
+   "stream": "https://escuelita-tv.github.io/media-019/qDDymkhL6ik/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/qDDymkhL6ik.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "EoWBHIZ1VMc",
+   "title": "Cómo hacer una telaraña con silicona muy fácil para Halloween",
+   "description": "Descubre cómo hacer una telaraña con silicona caliente, una manualidad de Halloween muy fácil y rápida que te servirá para decorar tu fiesta de Halloween de una forma terrorífica. ¡No te lo pierdas! Esta idea es muy sencilla de realizar, tan solo necesitarás una pistola de silicona, barras de silicona y seguir las instrucciones de este tutorial paso a paso. Ya verás cómo el proceso es súper fácil, solo tienes que repetirlo unas cuantas veces y en menos de 5 minutos tendrás una estupenda tela de araña para colgar en cualquier parte de tu casa. Al tratarse de un pegamento caliente, es muy fáci",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 95,
+   "stream": "https://escuelita-tv.github.io/media-018/EoWBHIZ1VMc/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/EoWBHIZ1VMc.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "XSFs7eL_94E",
+   "title": "Bruja de origami fácil paso a paso – Manualidad de Halloween",
+   "description": "Tutorial para hacer una bruja de origami fácil, una manualidad de Halloween muy sencilla que podrás enseñar a tus hijos o alumnos para decorar la fiesta de Halloween de este año. El único material que vamos a necesitar es una hoja de papel, que doblaremos y plegaremos sobre sí mismo para forma tanto el cuerpo como la cabeza y sombrero de la bruja. Después uniremos ambas piezas con un poco de pegamento. Esta bruja de papel es muy fácil de hacer, como verás es una manualidad sencilla en la que tú mismo puedes guiarles. Podrán adorar su propia habitación, el salón de la casa e incluso su clase",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 215,
+   "stream": "https://escuelita-tv.github.io/media-019/XSFs7eL_94E/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/XSFs7eL_94E.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "rCyt9iqaHZw",
+   "title": "Calabaza de Halloween con rollos de papel higiénico. ¡Moldes!",
+   "description": "Vamos a hacer una calabaza de Halloween con rollos de papel higiénico, una manualidad de reciclaje con la que podrás crear tu propia calaba de Hallowenn de una forma rápida, fácil y sobre todo, muy divertida. Que sería la fiesta de Halloween sin calabazas, pues aquí tenemos una manualidad dónde lo pasarás en grande creando tu propia calabaza reciclando los tubos de cartón que encontrarán dentro de los rollos de papel del WC. Esta idea es genial para decorar la casa e incluso como recurso para maestros y profesores que podrán utilizar para enseñar manualidades para Halloween con tubos de cart",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 116,
+   "stream": "https://escuelita-tv.github.io/media-019/rCyt9iqaHZw/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/rCyt9iqaHZw.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "ZyVdTIk_35I",
+   "title": "Cómo hacer una TELARAÑA con una bolsa de basura ¡Fácil!",
+   "description": "Aprende como hacer una tela de araña con una bolsa de basura paso a paso, una manualidad de Halloween muy fácil y rápida que podrás utilizar para decorar tu casa la noche de Halloween o incluso como disfraz. Esta manualidad es súper sencilla de hacer y es una estupenda idea para decorar vuestra fiesta de una forma terrorífica. Puedes poner estas telas de araña en las ventanas, pegadas en puertas o paredes, o incluso colgarlas del techo. Asegúrate de poner muchas para que dé mucho miedo. Esta idea es súper económica, ya que solamente necesitaremos una bolsa de plástico y unas tijeras. Tan sol",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 186,
+   "stream": "https://escuelita-tv.github.io/media-019/ZyVdTIk_35I/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/ZyVdTIk_35I.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "m8K1vuJezw8",
+   "title": "Araña de papel - Origami fácil y rápido para Halloween",
+   "description": "Tutorial para aprender cómo hacer una araña de papel fácil, una manualidad de origami para Halloween fácil y rápida con la que podrás crear divertidas arañas para decorar tu fiesta. ¡Son muy bonitas y no dan miedo! Esta manualidad es muy sencilla, el único material que vamos a necesitar es una hoja de papel. Si vas a utilizar esta araña como decoración para la Noche de Halloween, te aconsejamos que utilices papel negro, pero si la haces en cualquier otro momento prueba a realizarla con papeles de colores, verás que arañas más divertidas. Al tratarse de una araña de origami, no necesitaremos",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 334,
+   "stream": "https://escuelita-tv.github.io/media-019/m8K1vuJezw8/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/m8K1vuJezw8.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "54hAJyXGXLM",
+   "title": "Araña para Halloween con rollo de papel higiénico ¡Fácil!",
+   "description": "Tutorial para aprender cómo hacer una araña para Halloween reciclando el tubo de cartón de un rollo de papel higiénico. Se trata de una manualidad muy fácil para hacer, ya verás lo bien que queda para decorar tu habitación la noche de Halloween. Los materiales para realizar esta manualidad son limpiapipas de color negro y pintura de color negro que utilizaremos para pintar el rollo de papel que formará el cuerpo de nuestra araña. Puedes crearle detalles como los ojos o boca con cartulina o como tu prefieras. Esta manualidad es muy sencilla y enseñamos a través de ella la importancia de reali",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 137,
+   "stream": "https://escuelita-tv.github.io/media-019/54hAJyXGXLM/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/54hAJyXGXLM.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "nOAGD2NTYow",
+   "title": "Momia para Halloween con rollo de papel higiénico ¡Fácil!",
+   "description": "Sencillo tutorial para aprender cómo hacer una momia para Halloween utilizando un rollo de papel higiénico, una manualidad muy fácil con la que disfrutarás haciendo esta terrorífica figura. Para hacer esta manualidad vamos a utilizar dos tubos de cartón y un poco de papel higiénico. Este último lo cortaremos para hacer las vendas que recubrirán el cuerpo de nuestra momia. Como verás es una idea súper sencilla y rápida. Esta momia diy servirá para decorar su habitación o la fiesta del día de Halloween. Al hacer esta momia de Halloween estamos utilizando materiales reciclados, así que este ta",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 149,
+   "stream": "https://escuelita-tv.github.io/media-019/nOAGD2NTYow/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/nOAGD2NTYow.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "X-30m4Kdeig",
+   "title": "Gato negro de papel para decorar en Halloween",
+   "description": "Te enseñamos como hacer un gato negro para Halloween con papel. Se trata de una manualidad de Halloween muy fácil de hacer, en la que podrás doblar el papel o la cartulina hasta conseguir un divertido y simpático gatito. Aunque vamos a utilizar pegamento para pegar algunos pequeños detalles de nuestro gato, como la pajarita, realmente se trata de un gato negro de origami, ya que la mayor parte de esta manualidad se basa en realizar pliegues en el papel hasta conseguir nuestro gato. Esta idea es genial para hacer en Halloween, ya que al tratarse de un gato negro es ideal para decorar nuestra",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 247,
+   "stream": "https://escuelita-tv.github.io/media-019/X-30m4Kdeig/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/X-30m4Kdeig.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "19FIlkDs7cE",
+   "title": "Murciélago para Halloween con rollo de papel higiénico ¡Moldes!",
+   "description": "Aprende como hacer un murciélago para Halloween con un rollo de papel higiénico. Es una manualidad con rollos de papel muy fácil y rápida. Para hacer el cuerpo de nuestro murciélago vamos a utilizar el tubo de cartón que encontramos en el interior de los rollos de papel higiénico. Después haremos los colmillos, las alas y la boca con cartulina de colores. Para que esta manualidad sea todavía más fácil, podrás descargar los moldes (plantillas) para realizar de una forma sencilla las alas, boca y colmillos del murciélago. Al final de esta descripción encontrarás un enlace para poder descargarl",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 100,
+   "stream": "https://escuelita-tv.github.io/media-019/19FIlkDs7cE/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/19FIlkDs7cE.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "_XFwmZhUNMA",
+   "title": "Caja de papel fácil y original para envolver regalos",
+   "description": "Aprende como hacer una caja de papel fácil y rápido que te servirá para envolver regalos, una manualidad con papel muy sencilla que puedes utilizar para entregar tu regalo con un envoltorio original. Esta cajita de papel es muy sencilla de realizar, los materiales que necesitaremos serán una hoja de papel (puedes utilizar papel de colores o papel tipo scrapbook) y una cinta o cordel que utilizaremos para cerrar la caja. La forma de esta caja es muy original, ya que al abrirse tiene forma de estrella y cuando se va cerrando tendremos una base cuadrada que en la parte superior forma una figura",
+   "topic": "manualidades",
+   "collection": "cajas",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 306,
+   "stream": "https://escuelita-tv.github.io/media-019/_XFwmZhUNMA/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/_XFwmZhUNMA.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "fMvYzNGNikY",
+   "title": "Cómo hacer una hucha de unicornio con una lata",
+   "description": "Vas a aprender a hacer una hucha de unicornio reciclando una lata que tengas por casa, una manualidad de reciclaje que le encantará a cualquier persona que se la regales. Disfruta haciéndola con tus propias manos y además te servirá para guardar tus monedas. Los materiales son muy sencillos y fáciles de encontrar, necesitaras goma eva o foamy en varios colores, un cordón dorado y una lata que tengas por casa. En nuestro caso hemos utilizado una lata de leche, pero puede ser una lata de cacao o de cualquier cosa que tengas por casa. Las manualidades de unicornio son de las preferidas por los",
+   "topic": "manualidades",
+   "collection": "papel",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 371,
+   "stream": "https://escuelita-tv.github.io/media-020/fMvYzNGNikY/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/fMvYzNGNikY.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "NKDIiI4O9SA",
+   "title": "Construye un tren con tapones de corcho – Reciclaje para niños",
+   "description": "En este tutorial aprenderás como hacer un tren con tapones de corcho, una manualidad de reciclaje ideal para hacer con niños, ya que disfrutarán mientras construyen el tren y una vez terminado podrán jugar con él. Esta es una manualidad de reciclaje para niños en la que únicamente utilizaremos corcho como material. Vamos a construir tanto la locomotora de corcho como lo vagones, aunque tú puedes hacerlo tan largo como desees añadiendo más y más vagones. Incluso puedes dejar volar tu imaginación y hacer algún vagón de mercancías que transporta corchos. El tipo de corcho más indicado para real",
+   "topic": "manualidades",
+   "collection": "reciclaje",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 69,
+   "stream": "https://escuelita-tv.github.io/media-019/NKDIiI4O9SA/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/NKDIiI4O9SA.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "v-o83z_Til0",
+   "title": "Cómo hacer un barco con tapones de corcho fácil para niños",
+   "description": "En este vídeo vas a aprender a hacer un barco reutilizando tapones de corcho, una manualidad muy sencilla y rápida que servirá para que los niños puedan jugar en casa, porque además flota en el agua. Esta manualidad es muy fácil de hacer, como verás en el vídeo en pocos minutos puedes tenerla hecha. Es ideal para hacer con niños, ya que pueden realizarla ellos mismo y además, después pueden jugar con el barco en el agua. Además, esta es una manualidad de reciclaje, ya que vamos a hacerla reciclando tapones de corcho. Como sabes, existen varios tipos de tapones, en este caso los mejores son l",
+   "topic": "manualidades",
+   "collection": "reciclaje",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 50,
+   "stream": "https://escuelita-tv.github.io/media-019/v-o83z_Til0/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/v-o83z_Til0.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "vOwkK5nnbXI",
+   "title": "Reno de Navidad con corchos Manualidad para Navidad reciclaje",
+   "description": "Vamos a hacer un reno de Navidad con tapones de corcho, una manualidad para Navidad hecha con materiales reciclables que es muy fácil y rápida. Quedará genial como adorno en tu árbol de Navidad. ¿Te animas? Para hacer nuestro reno de Navidad hemos utilizado tapones de corcho de botellas de vino, que como podrás ver en el vídeo, son iguales por ambos lados. Hay que tener en cuenta que no todos los corchos son iguales, existen de diferentes formas y tamaños. ¡Tenedlo en cuenta! Esta manualidad navideña es muy fácil de realizar, aunque debes tener en cuenta que debes utilizarás herramientas com",
+   "topic": "manualidades",
+   "collection": "navidad",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 429,
+   "stream": "https://escuelita-tv.github.io/media-020/vOwkK5nnbXI/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/vOwkK5nnbXI.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "x-2H0CUcV2g",
+   "title": "Serpiente de corchos – Manualidad de reciclaje con corchos",
+   "description": "Vamos a aprender cómo hacer paso a paso una serpiente con corchos, una idea genial para reciclar los tapones de corcho que nos sobran de las botellas de vino y que en pocos minutos convertiremos en un divertidísimo juguete para niños. Para realizar esta manualidad hemos utilizado tapones de corcho de botellas de vino, que básicamente son un cilindro de corcho igual por ambos lados. Tened en cuenta que no todos los corchos son iguales, algunos tapones de corcho son más grandes por un extremo que por otro, como en las botellas de Champagne por ejemplo. El resultado de esta manualidad es un es",
+   "topic": "manualidades",
+   "collection": "reciclaje",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 460,
+   "stream": "https://escuelita-tv.github.io/media-020/x-2H0CUcV2g/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/x-2H0CUcV2g.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "dFr_2mtiVcU",
+   "title": "Flor con cápsulas de café Nespresso – Manualidad fácil",
+   "description": "Vamos a aprender cómo hacer paso a paso una flor con cápsulas de café Nespresso, una idea que nos permite reciclar capsulas de café para convertirlas en una bonita flor, que según las circunstancias usaremos como broche, colgante o incluso elemento decorativo. Hemos realizado la flor con capsulas de café Nespresso. Si utilizas otro tipo de capsulas de café tendrás que ver si son compatibles para hacer esta manualidad, aunque si tienes dudas puedes dejarnos un comentario con el tipo de capsulas que utilizas e intentaremos ayudarte dándote nuestra opinión. Esta manualidad es muy sencilla y ráp",
+   "topic": "manualidades",
+   "collection": "papel",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 385,
+   "stream": "https://escuelita-tv.github.io/media-020/dFr_2mtiVcU/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/dFr_2mtiVcU.jpg",
+   "creator": {
+    "name": "Manualidades Play",
+    "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
+    "channelDisplay": "youtube.com/@ManualidadesPlay"
+   }
+  },
+  {
+   "id": "6KVh7fop7-k",
+   "title": "Fantasma colgante de papel para Halloween - Manualidades fáciles",
+   "description": "Vamos a aprender cómo hacer un fantasma colgante de papel fácil y rápido, tan solo vamos a necesitar una hoja de papel y en menos de 5 minutos tendremos nuestro terrorífico fantasma colgando de la pared de nuestra habitación. ¿Te animas? Esta manualidad es muy sencilla, solamente necesitaremos una hoja de papel, un rotulador y unas tijeras. Como siempre, además de ver el tutorial, te animamos a que lo hagas tu mismo, verás como es tan fácil como parece. Si estas buscando ideas para decorar tu fiesta de halloween y te ha gustado nuestro fantasma colgante, seguro que te encantará visitar nuest",
+   "topic": "manualidades",
+   "collection": "halloween",
+   "ageBands": [
+    "6-9"
+   ],
+   "durationSec": 190,
+   "stream": "https://escuelita-tv.github.io/media-020/6KVh7fop7-k/master.m3u8",
+   "thumbnail": "https://escuelita-tv.github.io/feed/img/6KVh7fop7-k.jpg",
    "creator": {
     "name": "Manualidades Play",
     "channelUrl": "https://www.youtube.com/@ManualidadesPlay",
